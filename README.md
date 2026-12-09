@@ -22,6 +22,7 @@ Este proyecto fue desarrollado desde cero como una práctica personal para aplic
 | Q | Rotar la pieza |
 
 Las piezas descienden automáticamente durante la partida.
+El juego se basa en una lógica similar a la de Snake: utiliza un **Game Loop** que ejecuta continuamente las distintas operaciones necesarias para el funcionamiento del juego. Cada acción realizada durante el ciclo está implementada mediante funciones independientes, lo que permite modularizar el código y organizar mejor su estructura.
 
 ## 🛠️ Tecnologías utilizadas
 
